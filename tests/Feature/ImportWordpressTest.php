@@ -45,6 +45,20 @@ class ImportWordpressTest extends TestCase
         $this->assertSame(15, Service::count());
     }
 
+    public function test_the_other_services_are_imported(): void
+    {
+        Http::fake(['buildingsolutionspro.net/*' => Http::response(UploadedFile::fake()->image('p.jpg', 40, 30)->getContent())]);
+
+        $this->artisan('site:import-wordpress', ['file' => 'remodeling'])->assertSuccessful();
+        $this->artisan('site:import-wordpress', ['file' => 'other-services'])->assertSuccessful();
+
+        $this->assertSame(0, Project::where('is_active', false)->count());
+        $this->assertSame(0, Service::whereNull('image')->count());
+        $this->assertTrue(Service::all()->every(fn (Service $service) => $service->projects()->exists()));
+        $this->assertTrue(Project::all()->every(fn (Project $project) => count($project->gallery) <= 12));
+        $this->get('/projects')->assertOk()->assertSee('Mexican Consulate Roofing');
+    }
+
     public function test_a_missing_photo_leaves_the_project_untouched(): void
     {
         Http::fake(['*' => Http::response('', 404)]);

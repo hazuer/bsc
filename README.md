@@ -32,9 +32,10 @@ php artisan serve --port=8010
 
 ```bash
 php artisan site:import-wordpress remodeling
+php artisan site:import-wordpress other-services
 ```
 
-Lee `database/import/remodeling.json` (textos y fotos elegidas, máximo 12 por proyecto), descarga las fotos, las reduce y publica los proyectos. Se puede repetir: no toca los proyectos que ya tienen fotos. `--force` los vuelve a importar y reemplaza lo editado en el panel.
+Cada comando lee su archivo de `database/import/` (textos y fotos elegidas, máximo 12 por proyecto), descarga las fotos, las reduce y publica los proyectos. Se puede repetir: no toca los proyectos que ya tienen fotos. `--force` los vuelve a importar y reemplaza lo editado en el panel.
 
 ## Publicar
 

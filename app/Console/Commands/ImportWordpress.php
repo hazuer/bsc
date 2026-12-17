@@ -45,6 +45,10 @@ class ImportWordpress extends Command
             $failed += $this->attempt($item['title'], fn () => $this->importService($item));
         }
 
+        foreach ($data['service_images'] ?? [] as $slug => $url) {
+            $failed += $this->attempt("Foto de {$slug}", fn () => $this->importServiceImage($slug, $url));
+        }
+
         foreach ($data['projects'] ?? [] as $item) {
             $failed += $this->attempt($item['title'], fn () => $this->importProject($item));
         }
@@ -93,6 +97,20 @@ class ImportWordpress extends Command
         ]);
 
         return 'creado';
+    }
+
+    /** Solo completa los servicios que todavía no tienen foto. */
+    private function importServiceImage(string $slug, string $url): string
+    {
+        $service = Service::where('slug', $slug)->first() ?? throw new RuntimeException("falta el servicio {$slug}");
+
+        if ($service->image) {
+            return 'ya tiene foto';
+        }
+
+        $service->update(['image' => $this->photo($url, 'services')]);
+
+        return 'agregada';
     }
 
     private function importProject(array $item): string

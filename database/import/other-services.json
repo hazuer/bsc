@@ -1,0 +1,1274 @@
+{
+  "service_images": {
+    "roofing": "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7759.jpg",
+    "framing": "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7273.jpg",
+    "flooring": "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.58.jpg",
+    "cabinets-kitchen": "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7401-1.jpg",
+    "landscaping-cleanup": "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1099.jpg",
+    "specialty-other": "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen3.6.jpg"
+  },
+  "projects": [
+    {
+      "title": "Concrete Slabs",
+      "replaces": null,
+      "source": [
+        "elementor-4301"
+      ],
+      "service": "concrete-work",
+      "location": null,
+      "is_featured": false,
+      "summary": "Concrete slabs for homes, storage units, workshops, and outdoor spaces.",
+      "description": [
+        "We handle every pour with precision — from driveways and patios to foundations and walkways.",
+        "From framing to the final finish, we take care of every detail to deliver a strong, level, and flawless surface."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8824-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8827-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8421-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8419.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8362.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-10.3.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210309_163607-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210309_163624-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210715_140651-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7889.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7834.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8828-1.jpg"
+      ]
+    },
+    {
+      "title": "Concrete Pour & Steps",
+      "replaces": null,
+      "source": [
+        "elementor-4350"
+      ],
+      "service": "concrete-work",
+      "location": null,
+      "is_featured": false,
+      "summary": "Strong, safe concrete steps and flat work that enhance your entrance.",
+      "description": [
+        "The entrance to your home is the first impression, and well-built concrete steps make all the difference. We offer strong, safe, and visually appealing designs that provide comfortable, long-lasting access.",
+        "Our concrete flat work includes smooth, level surfaces for driveways, patios, sidewalks, and garage floors."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211020_174831-1-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211020_174818-1-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/image-10.png",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210819_193807-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210819_193718-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210819_193828-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210819_193925-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/image-9.png",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20191111_174407-1-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210823_161427-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210823_161538-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/image-15-1.png"
+      ]
+    },
+    {
+      "title": "Concrete Overlay",
+      "replaces": null,
+      "source": [
+        "elementor-4124"
+      ],
+      "service": "concrete-work",
+      "location": null,
+      "is_featured": false,
+      "summary": "A fresh, modern surface over your existing concrete — without the demolition.",
+      "description": [
+        "Worn or stained concrete floors? We apply a durable, decorative layer over your existing concrete, perfect for transforming patios, driveways, or interiors.",
+        "It covers cracks, stains, and wear with long-lasting, low-maintenance finishes."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7291.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7289.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7029.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7112.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7290.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6949.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6950.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7285.jpg"
+      ]
+    },
+    {
+      "title": "Concrete Countertops",
+      "replaces": null,
+      "source": [
+        "elementor-4343"
+      ],
+      "service": "concrete-work",
+      "location": null,
+      "is_featured": false,
+      "summary": "Custom concrete countertops designed to transform any space.",
+      "description": [
+        "Our concrete countertops are not just functional surfaces — they are design pieces. Whether it’s your kitchen, bathroom, or entertainment area, we offer custom solutions with polished finishes, personalized colors, and unique textures."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210811_142833-1-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210811_142842-1-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210811_142851-1-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210811_142913-1-scaled.jpg"
+      ]
+    },
+    {
+      "title": "Concrete Trench Drain",
+      "replaces": null,
+      "source": [
+        "elementor-4315",
+        "concrete-trench-drain"
+      ],
+      "service": "concrete-work",
+      "location": null,
+      "is_featured": false,
+      "summary": "Concrete trench drains designed to handle large volumes of water.",
+      "description": [
+        "We build concrete trench drain systems that provide high strength, durability, and efficient drainage tailored to your needs."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/Concrete-Trench-Drain-1.5-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/Concrete-Trench-Drain-1.6-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/Concrete-Trench-Drain-1.2-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/Concrete-Trench-Drain-1.3-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/Concrete-Trench-Drain-1.4-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/Concrete-Trench-Drain-scaled.jpg"
+      ]
+    },
+    {
+      "title": "Concrete Sidewalks & Patios",
+      "replaces": null,
+      "source": [
+        "elementor-4324"
+      ],
+      "service": "concrete-work",
+      "location": null,
+      "is_featured": false,
+      "summary": "Durable sidewalks, walkways, and patios with a clean, professional finish.",
+      "description": [
+        "Transform the exterior of your property with functional, attractive walkways that connect your outdoor spaces with harmony, safety, and style.",
+        "From ground preparation to the final finish, we take care of every detail to deliver safe, level, and great-looking results."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_3031.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_3024.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_3026.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_3042.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_3011.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_219.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/image-5.png",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210316_143758-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211206_154534-1-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-2.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen2.9.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_5942.jpg"
+      ]
+    },
+    {
+      "title": "Concrete Board",
+      "replaces": null,
+      "source": [
+        "elementor-4308"
+      ],
+      "service": "concrete-work",
+      "location": null,
+      "is_featured": false,
+      "summary": "Durable, moisture-resistant concrete board installation.",
+      "description": [
+        "Strength you can build on. Concrete boards offer superior durability and moisture resistance for walls, floors, and tile backing — a smart choice for long-lasting construction."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.94.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.95.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.97.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.99.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.4.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.8.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.68-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.3.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.6-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.2.jpg"
+      ]
+    },
+    {
+      "title": "Retaining Wall Footings",
+      "replaces": null,
+      "source": [
+        "elementor-4488"
+      ],
+      "service": "concrete-work",
+      "location": null,
+      "is_featured": false,
+      "summary": "Solid footings for strong, stable retaining walls.",
+      "description": [
+        "The foundation of a strong wall lies in its footings. We build solid and durable foundations that support the stability and strength of your retaining wall for many years."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_3389-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_3391-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_3392-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_3394-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_3390-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_3388-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_3331-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_3334-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_3332-2.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_3333-1.jpg"
+      ]
+    },
+    {
+      "title": "Stamped Concrete Brick",
+      "replaces": null,
+      "source": [
+        "elementor-4336",
+        "stamping-concrete-brick"
+      ],
+      "service": "concrete-work",
+      "location": null,
+      "is_featured": false,
+      "summary": "The look of real brick with the strength and versatility of concrete.",
+      "description": [
+        "Enhance your space with stamped concrete brick — an elegant, durable solution, perfect for patios, walkways, and driveways."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/stamping-concrete-brick-1.3-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/stamping-concrete-brick-1.4-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/stamping-concrete-brick-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/stamping-concrete-brick-1.2-scaled.jpg"
+      ]
+    },
+    {
+      "title": "Concrete Adhesive Removal",
+      "replaces": null,
+      "source": [
+        "elementor-4357"
+      ],
+      "service": "concrete-work",
+      "location": null,
+      "is_featured": false,
+      "summary": "Professional adhesive removal for concrete surfaces.",
+      "description": [
+        "We restore your floors with precision, leaving them clean, smooth, and ready for the next step."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210115_170426-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210114_142051_01-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210113_091921-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210112_080810-scaled.jpg"
+      ]
+    },
+    {
+      "title": "Concrete Fireplace",
+      "replaces": null,
+      "source": [
+        "elementor-4154"
+      ],
+      "service": "concrete-work",
+      "location": null,
+      "is_featured": false,
+      "summary": "Custom concrete fireplaces for indoor and outdoor spaces.",
+      "description": [
+        "Our concrete fireplaces combine functionality with a modern and sophisticated finish, creating unique pieces that become the centerpiece of any area.",
+        "We build strong, durable fireplaces with custom finishes to suit your style and create a warm ambiance in your home."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0218.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0226.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0253.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0208.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-1.1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0207.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0206.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1306.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0204.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0199.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0094.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0073.jpg"
+      ]
+    },
+    {
+      "title": "Wood Fences",
+      "replaces": null,
+      "source": [
+        "elementor-4742"
+      ],
+      "service": "fencing-railings",
+      "location": null,
+      "is_featured": false,
+      "summary": "Wood fences that combine durability and natural beauty.",
+      "description": [
+        "Whether you’re looking for classic charm, security, or a modern touch, we build fences that stand the test of time.",
+        "We handle the entire process, from installation to the final touches, so you have a sturdy, secure fence that’s built to last for years."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_1758.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6703.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_1759.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6700.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6697.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_1760.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_1766.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-3.2-3.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0845.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8007.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6694.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_1740.jpg"
+      ]
+    },
+    {
+      "title": "Vinyl Fence",
+      "replaces": null,
+      "source": [
+        "elementor-5025"
+      ],
+      "service": "fencing-railings",
+      "location": null,
+      "is_featured": false,
+      "summary": "Strong, modern, and elegant vinyl fences.",
+      "description": [
+        "We believe that your safety and your loved ones’ safety are non-negotiable. That’s why we install strong, modern, and elegant fences that protect your space without sacrificing style."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/10/20210122_150734.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/10/20210122_150739.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/10/20210122_150945.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/10/20210122_150721.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/10/20210122_150811.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/10/20210122_150623.jpg"
+      ]
+    },
+    {
+      "title": "Chain Link Fence",
+      "replaces": null,
+      "source": [
+        "elementor-4751"
+      ],
+      "service": "fencing-railings",
+      "location": null,
+      "is_featured": false,
+      "summary": "Well-built fences that define and protect what matters most.",
+      "description": [
+        "Smart design, precise installation, and durability for your home or business."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_2907.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_2908.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_2909.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_3135.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_3134.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_2910.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_2912.jpg"
+      ]
+    },
+    {
+      "title": "Glass Railings & Pool Fencing",
+      "replaces": null,
+      "source": [
+        "railing-glass-fences",
+        "elementor-4735"
+      ],
+      "service": "fencing-railings",
+      "location": null,
+      "is_featured": false,
+      "summary": "Glass railings that combine safety, strength, and elegance.",
+      "description": [
+        "Our glass railings provide a clean, modern look without sacrificing protection. Ideal for patios, balconies, staircases, and residential or commercial areas.",
+        "Around the pool, tempered glass barriers help keep children and pets safe without blocking the view."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9197.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8684.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9085.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9073.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9199.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9083.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9074.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8760.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9071.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8762.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8701.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8704.jpg"
+      ]
+    },
+    {
+      "title": "Concrete Pool Decks",
+      "replaces": null,
+      "source": [
+        "concrete-pool"
+      ],
+      "service": "pool-construction",
+      "location": null,
+      "is_featured": false,
+      "summary": "Stylish, durable pool decks that elevate your poolside experience.",
+      "description": [
+        "We offer a blend of aesthetics and functionality to create a stylish and durable pool deck that enhances the beauty of your outdoor space.",
+        "We also repair cracks, resurface worn areas, and correct leveling issues to bring back a smooth, attractive, and slip-resistant surface."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/911-1.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/913-1.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/910-1.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20201223_065759-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/931-1.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210525_191410-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210501_144358-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20201221_145422-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210501_144354-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20201216_163502-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20201211_101924-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210428_193136-scaled.jpg"
+      ]
+    },
+    {
+      "title": "Shower Tile",
+      "replaces": null,
+      "source": [
+        "elementor-5158"
+      ],
+      "service": "showers-tile",
+      "location": null,
+      "is_featured": false,
+      "summary": "Modern designs and unique textures for your shower.",
+      "description": [
+        "Transform your bathroom into a personal oasis with shower tiles that combine functionality and beauty.",
+        "We combine modern design, high-quality materials, and flawless finishes to offer you a unique experience every time you step in."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-8.6.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-8.8.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-8.9.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211004_123026-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211004_123016-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211004_123041-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211004_123308-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210908_113829-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210908_112518-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210901_172414-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-2.28.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.83.jpg"
+      ]
+    },
+    {
+      "title": "Bathroom Showers",
+      "replaces": null,
+      "source": [
+        "elementor-5152"
+      ],
+      "service": "showers-tile",
+      "location": null,
+      "is_featured": false,
+      "summary": "Modern, functional bathrooms with elegant finishes.",
+      "description": [
+        "We create modern and functional bathrooms with high-quality materials, modern tiles, perfect lighting, and details that make all the difference.",
+        "Design, comfort, and durability in a single space."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-9.5-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-9.2-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-9-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-9.6.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.7-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.6-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.5-2.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.12-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211004_185243-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211004_185207-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210708_195914-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210623_183603-scaled.jpg"
+      ]
+    },
+    {
+      "title": "Outdoor Shower",
+      "replaces": null,
+      "source": [
+        "elementor-5168"
+      ],
+      "service": "showers-tile",
+      "location": null,
+      "is_featured": false,
+      "summary": "Enjoy the freshness of the outdoors with an outdoor shower.",
+      "description": [
+        "Perfect for gardens, patios, or pool areas, our showers combine functionality with modern design and weather-resistant materials."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/10/imagen4.4.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/10/imagen4.6.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-8.4.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-8.3.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-8.2.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-8.jpg"
+      ]
+    },
+    {
+      "title": "Tile Installation",
+      "replaces": null,
+      "source": [
+        "elementor-5200"
+      ],
+      "service": "showers-tile",
+      "location": null,
+      "is_featured": false,
+      "summary": "Tile installation for floors, walls, kitchens, and bathrooms.",
+      "description": [
+        "Tile elevates any space with the perfect combination of durability, elegance, and versatility. We install a wide range of styles, colors, and textures, indoors and outdoors."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-6-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-6.2-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-5.1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/10/imagen-5.78.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-5.2.jpg"
+      ]
+    },
+    {
+      "title": "Selly Shower",
+      "replaces": null,
+      "source": [
+        "elementor-5178"
+      ],
+      "service": "showers-tile",
+      "location": null,
+      "is_featured": false,
+      "summary": "Unique designs and flawless finishes for your shower.",
+      "description": [
+        "Discover how a simple detail can change everything. Our tiles don’t just beautify — they transform spaces into experiences."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6079.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-2.19.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-2.20.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6082.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-2.24.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-2.25.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-2.17.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-2.12.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-2.9.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-2.15.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-2-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-2.3-1.jpg"
+      ]
+    },
+    {
+      "title": "DHS Shower",
+      "replaces": null,
+      "source": [
+        "elementor-5187"
+      ],
+      "service": "showers-tile",
+      "location": "Desert Hot Springs, CA",
+      "is_featured": false,
+      "summary": "A completely renewed bathroom with style and functionality.",
+      "description": [
+        "Transform your bathroom into a luxurious space with our modern-design showers made from high-quality materials. Style, comfort, and durability in every detail."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_5656.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_5654.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_5657.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_5653.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_5655.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_5661.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_5344.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_4253.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_4248.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_4243.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_4212.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_3317-1.jpg"
+      ]
+    },
+    {
+      "title": "Sierra Way Showers",
+      "replaces": null,
+      "source": [
+        "elementor-6208"
+      ],
+      "service": "showers-tile",
+      "location": null,
+      "is_featured": false,
+      "summary": "Modern finishes and details that make all the difference.",
+      "description": [
+        "Give your bathroom a fresh new look. We create functional, elegant spaces designed for your comfort."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7420.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7417.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7421.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7422.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7419.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7433.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7432.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7434.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7461.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7458.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_4669.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0897.jpg"
+      ]
+    },
+    {
+      "title": "Landers Richard Shower",
+      "replaces": "Landers Richard",
+      "source": [
+        "elementor-5194"
+      ],
+      "service": "showers-tile",
+      "location": "Landers, CA",
+      "is_featured": false,
+      "summary": "A luxurious, modern shower made from high-quality materials.",
+      "description": [
+        "Transform your bathroom into a luxurious space with our modern-design showers. Style, comfort, and durability in every detail."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_0635.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_0634.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_4890.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_0636.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_4889.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_0990.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0989.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_1013.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0952.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_0616.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0609.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0551.jpg"
+      ]
+    },
+    {
+      "title": "Edson Riverside",
+      "replaces": "Edson Riverside",
+      "source": [
+        "edson-riverside"
+      ],
+      "service": "showers-tile",
+      "location": "Riverside, CA",
+      "is_featured": false,
+      "summary": "We renovate your home so it looks, feels, and functions better.",
+      "description": [
+        "We transform spaces with design, quality, and attention to every detail."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7783-scaled.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7782-scaled.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7781-scaled.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7784-scaled.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7786-scaled.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7789-scaled.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7790-scaled.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7787-scaled.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7748.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7746.jpg"
+      ]
+    },
+    {
+      "title": "Stucco Repair",
+      "replaces": null,
+      "source": [
+        "elementor-5217"
+      ],
+      "service": "stucco",
+      "location": null,
+      "is_featured": false,
+      "summary": "Stucco repair that restores and protects your walls.",
+      "description": [
+        "Cracks, moisture, or wall damage? We fix cracks, dents, and uneven surfaces using high-quality materials and professional application.",
+        "We offer expert repair, texture matching, and fresh finishes that protect and beautify your home or business, inside or out."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7631.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7626.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen1-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen2.5-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7962.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210430_102823-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210430_102812-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7960.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6326.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7591.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210430_072610-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210426_111538-scaled.jpg"
+      ]
+    },
+    {
+      "title": "Stucco Bathroom Shower",
+      "replaces": null,
+      "source": [
+        "elementor-5223"
+      ],
+      "service": "stucco",
+      "location": null,
+      "is_featured": false,
+      "summary": "Elegant, durable, and modern stucco finishes for bathrooms.",
+      "description": [
+        "Stucco’s seamless, continuous surface helps prevent moisture and mold buildup, making cleaning and maintenance easier.",
+        "Available in a wide range of colors and textures, each shower is a handcrafted piece."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210423_152843-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210423_152839-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210423_151622-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.8.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.7.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.9.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.11.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.12.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.6.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.4.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.2.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-4.jpg"
+      ]
+    },
+    {
+      "title": "Garage Home",
+      "replaces": null,
+      "source": [
+        "elementor-5233"
+      ],
+      "service": "stucco",
+      "location": null,
+      "is_featured": false,
+      "summary": "Garages that combine functionality, safety, and style.",
+      "description": [
+        "We design and build residential garages and carports with custom solutions that integrate seamlessly with your home’s architecture."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-3.2.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-3.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-3.5.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-3.4.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-3.3.jpg"
+      ]
+    },
+    {
+      "title": "Roof Repair",
+      "replaces": null,
+      "source": [
+        "elementor-5256"
+      ],
+      "service": "roofing",
+      "location": null,
+      "is_featured": false,
+      "summary": "Roof repair, replacement, and torch-down roofing.",
+      "description": [
+        "A damaged roof can lead to leaks, moisture, and structural damage. Our roof repair service offers fast, durable, and professional solutions.",
+        "A good roof doesn’t just cover — it adds safety, value, and style to your property."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2023/10/roof-12.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2023/10/roof-14.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211027_133923.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211027_133910.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_5886.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_5871.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_5648.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_5657-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211027_133906-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211012_120400-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211011_090338-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2023/10/roof-9.jpg"
+      ]
+    },
+    {
+      "title": "Roofing & Stucco",
+      "replaces": null,
+      "source": [
+        "elementor-5262"
+      ],
+      "service": "roofing",
+      "location": null,
+      "is_featured": false,
+      "summary": "Roofing and stucco that protect your home and enhance its appearance.",
+      "description": [
+        "We install strong, functional roofs and apply stucco for smooth, clean, and flawless walls."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7772.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7759.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7760.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7771.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7758.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7728.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7727.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7125.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7119.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7083.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7086.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7566.jpg"
+      ]
+    },
+    {
+      "title": "Mexican Consulate Roofing",
+      "replaces": "Mexican Consulate",
+      "source": [
+        "mexican-consulate"
+      ],
+      "service": "roofing",
+      "location": null,
+      "is_featured": false,
+      "summary": "High-quality roofing work for the Mexican Consulate.",
+      "description": [
+        "We carry out high-quality roofing work for consulates, with a focus on safety, durability, and institutional presentation."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_913-1.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_911.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_912.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_915.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_916.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_914.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_901.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_909.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_907.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_902.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_905.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_904.jpeg"
+      ]
+    },
+    {
+      "title": "Framing Installation",
+      "replaces": null,
+      "source": [
+        "elementor-5293"
+      ],
+      "service": "framing",
+      "location": null,
+      "is_featured": false,
+      "summary": "Strong, precise structures that are made to last.",
+      "description": [
+        "From the foundation to the roof, we take care of every measurement, every cut, and every detail — ensuring your home has the strength and stability it deserves.",
+        "We build frames for homes, commercial spaces, shade structures, and decks."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7273.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/11/IMG_7277.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7327.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7326.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7225.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7370.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-5.3-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-5.2-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-5.5-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_4685.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7166.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6135.jpg"
+      ]
+    },
+    {
+      "title": "Shade Structure Framing",
+      "replaces": null,
+      "source": [
+        "elementor-5287"
+      ],
+      "service": "framing",
+      "location": null,
+      "is_featured": false,
+      "summary": "Shade structures built for outdoor living.",
+      "description": [
+        "We build strong, precise shade structures so you can enjoy your patio all year round."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen1.1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-5.11.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/1imagen-5.13.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-5.12.jpg"
+      ]
+    },
+    {
+      "title": "Framing Repair",
+      "replaces": null,
+      "source": [
+        "elementor-5281"
+      ],
+      "service": "framing",
+      "location": null,
+      "is_featured": false,
+      "summary": "Structural framing repair, wall removal, and soffit and fascia repair.",
+      "description": [
+        "Our framing service includes the removal of middle walls with strategic reinforcement from inside the attic, for renovation-ready finishes.",
+        "We also repair soffit and fascia to protect your home and restore its appearance."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210407_175447-1-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210319_183141-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210319_183237-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.88.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.87.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.13.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_5325-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_5330-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210319_183112-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210325_171841-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.93-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/IMG_5287-1.jpg"
+      ]
+    },
+    {
+      "title": "Polished Concrete",
+      "replaces": null,
+      "source": [
+        "elementor-5373"
+      ],
+      "service": "flooring",
+      "location": null,
+      "is_featured": false,
+      "summary": "Elegant, durable, and low-maintenance polished concrete.",
+      "description": [
+        "Ideal for both indoor and outdoor spaces, our polishing enhances the natural beauty of concrete while improving its resistance to wear."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.58.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.57.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.55.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-12.8.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-12.10.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-12.7.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.56.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.54-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-12.6.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-12.5.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-12.2.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-12.jpg"
+      ]
+    },
+    {
+      "title": "Outdoor Bathroom Floor Polishing",
+      "replaces": null,
+      "source": [
+        "elementor-5367"
+      ],
+      "service": "flooring",
+      "location": null,
+      "is_featured": false,
+      "summary": "Polished floors that combine shine, style, and easy maintenance.",
+      "description": [
+        "Transform your outdoor bathroom with durable polished finishes, perfect for keeping your space clean, modern, and sophisticated."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-11.1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-11.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/10/imagen4.4.jpg"
+      ]
+    },
+    {
+      "title": "Floor Polishing",
+      "replaces": null,
+      "source": [
+        "vinyl-fence"
+      ],
+      "service": "flooring",
+      "location": null,
+      "is_featured": false,
+      "summary": "We transform dull surfaces into bright, elegant, and durable finishes.",
+      "description": [
+        "We use modern equipment and high-quality products to achieve a flawless, long-lasting result."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-7.1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-7.2.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-7.3.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-7.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-7.4.jpg"
+      ]
+    },
+    {
+      "title": "Plumbing Installation",
+      "replaces": null,
+      "source": [
+        "plumbing"
+      ],
+      "service": "plumbing",
+      "location": null,
+      "is_featured": false,
+      "summary": "New pipe installation, preventive maintenance, and repairs.",
+      "description": [
+        "Whether it’s an emergency repair, preventive maintenance, or new pipe installation, we’re ready to help when you need it most.",
+        "We fix leaks, replace pipes, and install sinks, showers, toilets, and more."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20240509_124958.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_1344.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6422.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_1331.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_1334.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_1119-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_1336.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_1121-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7201.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7184.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6418.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6270.jpg"
+      ]
+    },
+    {
+      "title": "Plumbing Repair",
+      "replaces": null,
+      "source": [
+        "elementor-5385"
+      ],
+      "service": "plumbing",
+      "location": null,
+      "is_featured": false,
+      "summary": "Fast, professional repairs for leaks, clogged pipes, and low water pressure.",
+      "description": [
+        "We detect and fix leaks, replace damaged pipes, and repair faucets, toilets, showers, and more.",
+        "We use quality materials and proven techniques to ensure long-lasting results."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211019_083605-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211019_084013-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210911_145456-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210911_145512-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210911_145503-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210911_145538-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210908_131228-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210910_165944-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210910_170005-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211020_153644-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211020_153424-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20211020_163211-scaled.jpg"
+      ]
+    },
+    {
+      "title": "Sierra Kitchen",
+      "replaces": null,
+      "source": [
+        "elementor-5850"
+      ],
+      "service": "cabinets-kitchen",
+      "location": null,
+      "is_featured": false,
+      "summary": "Modern, durable cabinets custom-made to fit your space.",
+      "description": [
+        "Upgrade your kitchen with cabinets that combine style, functionality, and quality in every detail."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7398-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7401-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7540.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7399-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7403-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7537.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_5814.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_5816.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7539.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7415-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_5755.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_5145.jpg"
+      ]
+    },
+    {
+      "title": "DHS Kitchen",
+      "replaces": null,
+      "source": [
+        "elementor-5850"
+      ],
+      "service": "cabinets-kitchen",
+      "location": "Desert Hot Springs, CA",
+      "is_featured": false,
+      "summary": "A refreshed kitchen with modern, functional cabinets.",
+      "description": [
+        "Refresh the heart of your home with modern, durable cabinets. We design spaces that combine style and practicality, making the most of every corner."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6071.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6072.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6066.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6064.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6063.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6061.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6059.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6054.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6052.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_5912.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_5911.jpg"
+      ]
+    },
+    {
+      "title": "Sierra Gardening",
+      "replaces": null,
+      "source": [
+        "elementor-5980"
+      ],
+      "service": "landscaping-cleanup",
+      "location": null,
+      "is_featured": false,
+      "summary": "Cleanup, grading, and a garden that looks brand new.",
+      "description": [
+        "Does your garden need a makeover? We offer professional cleaning and leveling to leave your green space looking clean, even, and ready for any project."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1092.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1090.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1099.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1098.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1081.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1101.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1104.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1103.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1107.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1096.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1088.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1083.jpg"
+      ]
+    },
+    {
+      "title": "Garden Cleanup",
+      "replaces": null,
+      "source": [
+        "elementor-6184"
+      ],
+      "service": "landscaping-cleanup",
+      "location": null,
+      "is_featured": false,
+      "summary": "We leave your garden clean, tidy, and ready to enjoy.",
+      "description": [
+        "We offer professional garden cleaning services, including leaf, weed, and debris removal, basic pruning, and general green space maintenance."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1161.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1173.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1172.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1170.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1160.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1163.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1168.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1167.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1169.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_1164.jpg"
+      ]
+    },
+    {
+      "title": "Drywall Installation & Repair",
+      "replaces": null,
+      "source": [
+        "drywall-2"
+      ],
+      "service": "drywall",
+      "location": null,
+      "is_featured": false,
+      "summary": "Smooth, clean walls and ceilings — like new.",
+      "description": [
+        "From fixing cracks, holes, and dents to applying a fresh coat of paint, we handle every step with precision and care."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-3.5-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-3.3-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7243.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7244.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7245.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9123.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9121.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-3.2-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-3-1.jpg"
+      ]
+    },
+    {
+      "title": "Main Electrical Feed",
+      "replaces": null,
+      "source": [
+        "tree-tile"
+      ],
+      "service": "electrical",
+      "location": null,
+      "is_featured": false,
+      "summary": "Main electrical feed, 200 feet from the pole to the house.",
+      "description": [
+        "We provide safe, efficient electrical solutions tailored to your needs, from full installations and wiring to maintenance and system upgrades."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-9.3.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-9.2.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-9.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.72.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-9.4.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.75.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.77.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.74.jpg"
+      ]
+    },
+    {
+      "title": "Stone Work",
+      "replaces": null,
+      "source": [
+        "elementor-5345",
+        "work-stone"
+      ],
+      "service": "specialty-other",
+      "location": null,
+      "is_featured": false,
+      "summary": "Timeless beauty and strength with expert stone work.",
+      "description": [
+        "From elegant walkways to sturdy retaining walls, our custom stone installations bring natural charm and durability to your outdoor and indoor spaces.",
+        "We work with natural and synthetic stone, ideal for kitchens, bathrooms, decorative walls, and outdoor areas."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen3.6.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8804.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen3.8.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen3.7.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8803.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen3.5.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen3.4.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen3.2.jpg"
+      ]
+    },
+    {
+      "title": "Epoxy Floors",
+      "replaces": null,
+      "source": [
+        "elementor-5359",
+        "epoxy-mother-of-pearl"
+      ],
+      "service": "specialty-other",
+      "location": null,
+      "is_featured": false,
+      "summary": "Durable, glossy epoxy coatings, including mother-of-pearl finishes.",
+      "description": [
+        "With a smooth, glossy, and resistant finish, epoxy not only enhances the look of your space but also protects it from moisture, abrasion, and everyday wear.",
+        "Add timeless glamour with epoxy and mother of pearl, or choose a clean, modern gray."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210227_155402-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210227_155411-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210227_155343-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210227_155106-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210227_155100-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210225_154454-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-6.3.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-6.6.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-6.2.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-6.5.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-6.1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210220_174910-scaled.jpg"
+      ]
+    },
+    {
+      "title": "Concrete & Wood Staining",
+      "replaces": null,
+      "source": [
+        "stain"
+      ],
+      "service": "specialty-other",
+      "location": null,
+      "is_featured": false,
+      "summary": "Long-lasting stains that bring concrete and wood back to life.",
+      "description": [
+        "With a wide range of shades and effects, stained concrete is ideal for floors, patios, driveways, and walkways.",
+        "On wood, our staining and re-sealing services enhance natural beauty, add rich color, and create a protective layer that lasts."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210915_160256-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210915_154850-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/20210915_160305-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_7697.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210526_191637.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210528_174911-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_206.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_209.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210427_160306-1-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210525_150525-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_200.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/06/20210513_212649-scaled.jpg"
+      ]
+    }
+  ]
+}
