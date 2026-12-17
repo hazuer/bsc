@@ -1,0 +1,359 @@
+{
+  "services": [
+    {
+      "title": "Drywall",
+      "source": "drywall-2",
+      "icon": "fa-ruler-combined",
+      "photo": "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen-3.5-1.jpg",
+      "summary": "Drywall installation, repair, and painting with a flawless finish.",
+      "description": [
+        "Shape your spaces with elegance and precision. Our drywall installation service offers lightweight, durable walls and ceilings with a flawless finish.",
+        "Our drywall repair and painting services restore your walls to perfect condition — smooth, clean, and like new. From fixing cracks, holes, and dents to applying a fresh coat of paint, we handle every step with precision and care."
+      ],
+      "items": [
+        "Drywall Installation",
+        "Drywall Repair",
+        "Painting"
+      ]
+    },
+    {
+      "title": "Electrical",
+      "source": "tree-tile",
+      "icon": "fa-bolt",
+      "photo": "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_2058.jpg",
+      "summary": "Safe, efficient electrical solutions tailored to your needs.",
+      "description": [
+        "We provide safe, efficient electrical solutions tailored to your needs. From full installations and wiring to maintenance and system upgrades, we use high-quality materials and certified technicians to ensure long-lasting, professional service."
+      ],
+      "items": [
+        "Electrical Installations",
+        "Wiring",
+        "Maintenance",
+        "System Upgrades"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Rebecca Remodel",
+      "replaces": "Rebecca",
+      "source": "elementor-4924",
+      "service": "remodeling",
+      "location": null,
+      "is_featured": true,
+      "summary": "We remodel any space in your home and turn it into an unforgettable place.",
+      "description": [
+        "We remodel any space in your home and turn it into an unforgettable place.",
+        "Your ideas brought to life with design, quality, and dedication."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6678.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6610.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6611.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6625.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6626.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6628.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6604.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6608.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6623.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6023.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_5996.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_5969.jpg"
+      ]
+    },
+    {
+      "title": "Scott ADU Remodel",
+      "replaces": "Scott",
+      "source": "elementor-4978",
+      "service": "remodeling",
+      "location": "Twentynine Palms, CA",
+      "is_featured": false,
+      "summary": "We know your home is more than just a space – it’s the place where you live your best moments.",
+      "description": [
+        "We know your home is more than just a space – it’s the place where you live your best moments.",
+        "With our remodeling service, we transform every corner into a modern, functional, and stylish area."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4632.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4631.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4299.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4674.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4681.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4546.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4545.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4556.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4273.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4266.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4291.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4274.jpg"
+      ]
+    },
+    {
+      "title": "Criss Remodel",
+      "replaces": "Criss",
+      "source": "elementor-4972",
+      "service": "remodeling",
+      "location": null,
+      "is_featured": false,
+      "summary": "Our remodeling service transforms outdated areas into functional, comfortable, and stylish spaces.",
+      "description": [
+        "Our remodeling service transforms outdated areas into functional, comfortable, and stylish spaces.",
+        "Whether it’s a full renovation or a partial upgrade, we handle every detail so you can experience the transformation stress-free. Quality, design, and trust in every project."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/01/IMG_7896.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/20240912_152023-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/20240912_152028-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/20240912_152009-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/20240912_152117-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/20240912_151129-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/08/20240912_152126-scaled.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/01/IMG_7894.jpeg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_2812-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_2632.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_2540.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_2541.jpg"
+      ]
+    },
+    {
+      "title": "Sierra Way Remodel",
+      "replaces": "Sierra Way",
+      "source": "elementor-4962",
+      "service": "remodeling",
+      "location": null,
+      "is_featured": true,
+      "summary": "We remodel your home to make it look and work better.",
+      "description": [
+        "We remodel your home to make it look and work better.",
+        "From simple updates to full renovations, we enhance every space with smart design, quality work, and efficiency."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7449.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7451.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7464.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7448.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7466.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7462.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7456.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7458.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7437.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7441.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0891.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0888.jpg"
+      ]
+    },
+    {
+      "title": "DHS Bedroom Remodel",
+      "replaces": "DHS",
+      "source": "remodeling",
+      "service": "remodeling",
+      "location": "Desert Hot Springs, CA",
+      "is_featured": false,
+      "summary": "We transform your room into a modern, cozy, and personalized space.",
+      "description": [
+        "We transform your room into a modern, cozy, and personalized space.",
+        "Whether you’re aiming for a minimalist, elegant, or warm style, we upgrade everything from floors and walls to lighting, closets, and finishes — all with precision and care."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8570.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8569.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8567.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_6941.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8572.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8573.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8431.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8182.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8180.jpg"
+      ]
+    },
+    {
+      "title": "29 Palms Remodel",
+      "replaces": "29 Palms",
+      "source": "elementor-4937",
+      "service": "remodeling",
+      "location": "Twentynine Palms, CA",
+      "is_featured": false,
+      "summary": "Give your home a fresh new look with our remodeling expertise.",
+      "description": [
+        "Give your home a fresh new look with our remodeling expertise.",
+        "We transform old or worn-out spaces into functional, modern, and vibrant areas. Whether it’s a full renovation or a small upgrade, we work with you to achieve the results you expect — or even better."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9951.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9950.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9949.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9942.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9941.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9952.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9947.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9313.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8976.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8987.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8971.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8957.jpg"
+      ]
+    },
+    {
+      "title": "Travis Remodel",
+      "replaces": "Travis",
+      "source": "elementor-4917",
+      "service": "remodeling",
+      "location": null,
+      "is_featured": false,
+      "summary": "Our remodeling service offers complete solutions with high-quality finishes, attention to detail, and functional designs.",
+      "description": [
+        "Our remodeling service offers complete solutions with high-quality finishes, attention to detail, and functional designs.",
+        "Whether it’s modernizing interiors, renovating kitchens, or updating bathrooms, we’re ready to bring your vision to life."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0921.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_0922.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.51.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.50.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.55.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.52.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.46.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.48.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.43.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.42.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.37.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.36.jpg"
+      ]
+    },
+    {
+      "title": "Allison Remodel",
+      "replaces": "Allison",
+      "source": "elementor-4910",
+      "service": "remodeling",
+      "location": null,
+      "is_featured": false,
+      "summary": "Our remodeling service transforms your house into the space you’ve always dreamed of.",
+      "description": [
+        "Our remodeling service transforms your house into the space you’ve always dreamed of.",
+        "Whether it’s a full renovation or specific upgrades, we work with attention to detail, quality materials, and a personalized approach to reflect your style and needs."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_5883.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_5847-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.24.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.23.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.17.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_5838.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.26.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.27.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.19.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.18.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.28.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/imagen5.25.jpg"
+      ]
+    },
+    {
+      "title": "Matt Remodel",
+      "replaces": "Matt – 29 Palms",
+      "source": "remodeling-matt",
+      "service": "remodeling",
+      "location": "Twentynine Palms, CA",
+      "is_featured": true,
+      "summary": "We transform your home from the ground up to the finishing touches.",
+      "description": [
+        "We transform your home from the ground up to the finishing touches.",
+        "We renovate every space to give it new life, more comfort, style, and functionality."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7262.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7263.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6875.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6872.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7281.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_7284.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6864.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6861.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_6803.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_5923.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_5885.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_5803.jpg"
+      ]
+    },
+    {
+      "title": "Mobile Home Remodel",
+      "replaces": null,
+      "source": "elementor-4989",
+      "service": "remodeling",
+      "location": "Desert Hot Springs, CA",
+      "is_featured": false,
+      "summary": "We are passionate about transforming spaces and turning them into places that inspire.",
+      "description": [
+        "We are passionate about transforming spaces and turning them into places that inspire.",
+        "Every remodeling project we undertake is designed to adapt to your needs and lifestyle. We renovate interiors and exteriors with quality finishes, taking care of every detail to improve your home."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_3099.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_3095.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_3101.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_3093.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_3106.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_3112.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_07006.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_07004.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2026/02/IMG_07001.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_0517.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_0154.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_0127.jpg"
+      ]
+    },
+    {
+      "title": "Manufactured Home Remodel",
+      "replaces": null,
+      "source": "elementor-4954",
+      "service": "remodeling",
+      "location": null,
+      "is_featured": false,
+      "summary": "We remodel kitchens to be functional, modern, and full of style.",
+      "description": [
+        "We remodel kitchens to be functional, modern, and full of style.",
+        "From cabinets and countertops to lighting and flooring, we create spaces where cooking becomes a joy and gathering feels special."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9779.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9781.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9776.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9787.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9795.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9786.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9794.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9855-1.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9407.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9282.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_9214.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/07/IMG_8919.jpg"
+      ]
+    },
+    {
+      "title": "Mobile Home Full Setup",
+      "replaces": null,
+      "source": "elementor-5431",
+      "service": "remodeling",
+      "location": null,
+      "is_featured": false,
+      "summary": "We take care of everything to ensure your mobile home is ready, safe, and comfortable!",
+      "description": [
+        "We take care of everything to ensure your mobile home is ready, safe, and comfortable!",
+        "We offer a complete installation service, paying attention to every detail so you can simply enjoy your new home."
+      ],
+      "photos": [
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4072.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4070.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4074.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4069.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4073.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4512.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4065.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4048.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4397.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_1991.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_2058.jpg",
+        "https://buildingsolutionspro.net/wp-content/uploads/2025/09/IMG_4040.jpg"
+      ]
+    }
+  ]
+}
