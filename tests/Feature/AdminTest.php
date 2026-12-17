@@ -46,6 +46,17 @@ class AdminTest extends TestCase
         }
     }
 
+    public function test_edit_buttons_in_the_lists_open_the_form(): void
+    {
+        $this->actingAs(User::factory()->create());
+
+        foreach (['services', 'projects'] as $section) {
+            $html = $this->get("/admin/{$section}")->assertOk()->getContent();
+            $this->assertSame(1, preg_match("~/admin/{$section}/[^\"/]+/edit~", $html, $match));
+            $this->get($match[0])->assertOk();
+        }
+    }
+
     public function test_project_with_photos_can_be_created_and_published(): void
     {
         $this->actingAs(User::factory()->create());
