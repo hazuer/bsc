@@ -77,6 +77,10 @@ class ManageSettings extends Page
                     TextInput::make('hero_title')->label('Título principal')->required()->maxLength(120),
                     TextInput::make('hero_highlight')->label('Título destacado')->maxLength(120),
                     Textarea::make('hero_description')->label('Descripción principal')->rows(3)->maxLength(400)->columnSpanFull(),
+                    TextInput::make('hero_button_quote')->label('Botón de cotización')->placeholder('Request a Quote')->maxLength(40)
+                        ->helperText('Lleva al formulario de contacto. Vacío = texto de ejemplo.'),
+                    TextInput::make('hero_button_work')->label('Botón de proyectos')->placeholder('See Our Work')->maxLength(40)
+                        ->helperText('Lleva al portafolio. Vacío = texto de ejemplo.'),
                     TextInput::make('services_title')->label('Título de servicios')->maxLength(150),
                     Textarea::make('services_description')->label('Texto de servicios')->rows(2)->maxLength(400),
                     TextInput::make('projects_title')->label('Título de proyectos')->maxLength(150),

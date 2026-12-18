@@ -22,17 +22,17 @@ class SlideResource extends Resource
 {
     protected static ?string $model = Slide::class;
 
-    protected static ?string $navigationLabel = 'Carrusel de inicio';
+    protected static ?string $navigationLabel = 'Fotos de respaldo';
 
-    protected static ?string $breadcrumb = 'Carrusel de inicio';
+    protected static ?string $breadcrumb = 'Fotos de respaldo del hero';
 
-    protected static ?string $modelLabel = 'foto del carrusel';
+    protected static ?string $modelLabel = 'foto de respaldo';
 
-    protected static ?string $pluralModelLabel = 'carrusel de inicio';
+    protected static ?string $pluralModelLabel = 'fotos de respaldo';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
-    protected static ?int $navigationSort = 1;
+    protected static ?int $navigationSort = 90;
 
     public static function form(Schema $schema): Schema
     {

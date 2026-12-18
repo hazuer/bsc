@@ -13,7 +13,11 @@ document.addEventListener('DOMContentLoaded', () => {
         toggle.querySelector('i').className = open ? 'fas fa-times' : 'fas fa-bars';
     };
 
-    toggle.addEventListener('click', () => setMenu(!menu.classList.contains('active')));
+    toggle.addEventListener('click', () => {
+        const open = !menu.classList.contains('active');
+        if (open) setSearch(false);
+        setMenu(open);
+    });
     navLinks.forEach((link) => link.addEventListener('click', () => setMenu(false)));
 
     /* Header background and, on the home page, the link of the visible section */
@@ -40,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
     onScroll();
 
     /* Hero slider */
-    const slides = document.querySelectorAll('.hero-slider .slide');
+    const slides = document.querySelectorAll('.hero:not(.cine) .hero-slider .slide, .page-hero .hero-slider .slide');
     let currentSlide = 0;
 
     if (slides.length > 1) {
@@ -49,6 +53,62 @@ document.addEventListener('DOMContentLoaded', () => {
             currentSlide = (currentSlide + 1) % slides.length;
             slides[currentSlide].classList.add('active');
         }, 6000);
+    }
+
+    /* Home hero: each thumbnail's progress bar sets the pace */
+    const cine = document.querySelector('.cine');
+    if (cine) {
+        const frames = cine.querySelectorAll('.cine-slider .slide');
+        const captions = cine.querySelectorAll('.cine-caption');
+        const thumbs = cine.querySelectorAll('.cine-thumb');
+        const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        let shown = 0;
+
+        const go = (next) => {
+            shown = (next + frames.length) % frames.length;
+            [frames, captions, thumbs].forEach((list) => list.forEach((el, i) => el.classList.toggle('active', i === shown)));
+            captions.forEach((caption, i) => {
+                caption.toggleAttribute('aria-hidden', i !== shown);
+                caption.tabIndex = i === shown ? 0 : -1;
+            });
+            thumbs.forEach((thumb, i) => thumb.toggleAttribute('aria-current', i === shown));
+        };
+
+        thumbs.forEach((thumb, i) => {
+            thumb.addEventListener('click', () => go(i));
+            thumb.querySelector('.cine-progress').addEventListener('animationend', () => {
+                if (!still && i === shown) go(shown + 1);
+            });
+        });
+
+        // Pausa mientras el teclado recorre la barra inferior
+        cine.addEventListener('focusin', (event) => cine.classList.toggle('paused', !!event.target.closest('.cine-bottom')));
+        cine.addEventListener('focusout', () => cine.classList.remove('paused'));
+    }
+
+    /* Counters under the hero */
+    const counters = document.querySelectorAll('[data-count]');
+    if (counters.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const count = (el) => {
+            const target = Number(el.dataset.count);
+            const start = performance.now();
+            const step = (now) => {
+                const t = Math.min((now - start) / 1600, 1);
+                el.textContent = Math.round(target * (1 - Math.pow(1 - t, 3)));
+                if (t < 1) requestAnimationFrame(step);
+            };
+            requestAnimationFrame(step);
+        };
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.filter((entry) => entry.isIntersecting).forEach((entry) => {
+                count(entry.target);
+                counterObserver.unobserve(entry.target);
+            });
+        }, { threshold: 0.6 });
+        counters.forEach((el) => {
+            el.textContent = '0';
+            counterObserver.observe(el);
+        });
     }
 
     /* Reveal on scroll */
@@ -60,6 +120,43 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { threshold: 0.05 });
 
     document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right').forEach((el) => observer.observe(el));
+
+    /* Search box: the magnifier opens it; without JavaScript it links to the search page */
+    const searchToggle = document.getElementById('search-toggle');
+    const searchPanel = document.getElementById('search-panel');
+    const searchInput = document.getElementById('search-input');
+
+    const setSearch = (open) => {
+        searchPanel.hidden = !open;
+        header.classList.toggle('search-open', open);
+        searchToggle.setAttribute('aria-expanded', open);
+        if (open) {
+            setMenu(false);
+            searchInput.focus();
+            searchInput.select();
+        }
+    };
+
+    searchToggle.addEventListener('click', (event) => {
+        event.preventDefault();
+        setSearch(searchPanel.hidden);
+    });
+    document.getElementById('search-close').addEventListener('click', () => {
+        setSearch(false);
+        searchToggle.focus();
+    });
+    searchPanel.querySelector('form').addEventListener('submit', (event) => {
+        if (!searchInput.value.trim()) event.preventDefault();
+    });
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !searchPanel.hidden) {
+            setSearch(false);
+            searchToggle.focus();
+        }
+    });
+    document.addEventListener('click', (event) => {
+        if (!searchPanel.hidden && !header.contains(event.target)) setSearch(false);
+    });
 
     /* Project filters */
     const filters = document.querySelectorAll('.filter');

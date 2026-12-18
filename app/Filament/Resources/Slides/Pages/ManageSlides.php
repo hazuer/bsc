@@ -10,7 +10,12 @@ class ManageSlides extends ManageRecords
 {
     protected static string $resource = SlideResource::class;
 
-    protected static ?string $title = 'Carrusel de inicio';
+    protected static ?string $title = 'Fotos de respaldo del hero';
+
+    public function getSubheading(): ?string
+    {
+        return 'Solo aparecen en el hero si ningún proyecto tiene activado "Mostrar en el hero". Para elegir las fotos del hero, ve a Proyectos.';
+    }
 
     protected function getHeaderActions(): array
     {

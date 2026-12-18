@@ -57,7 +57,10 @@ class ProjectResource extends Resource
                 ImageUpload::make('cover_image', 'projects')->label('Foto de portada'),
                 Select::make('service_id')->label('Categoría (servicio)')->relationship('service', 'title')->searchable()->preload(),
                 Toggle::make('is_active')->label('Visible en el sitio')->default(true),
-                Toggle::make('is_featured')->label('Mostrar en inicio')->helperText('En inicio aparecen hasta 6 proyectos.'),
+                Toggle::make('in_hero')->label('Mostrar en el hero')
+                    ->helperText('Fotos grandes al abrir el sitio: hasta 8 proyectos, en el orden de la lista. Necesita foto de portada.'),
+                Toggle::make('is_featured')->label('Proyecto destacado')
+                    ->helperText('Sección "proyectos destacados" más abajo en el inicio: hasta 6.'),
                 TextInput::make('slug')->label('Dirección web')->prefix('/projects/')
                     ->alphaDash()->maxLength(180)->unique(ignoreRecord: true)
                     ->helperText('Déjalo vacío para generarla con el nombre.'),
@@ -73,7 +76,8 @@ class ProjectResource extends Resource
                 TextColumn::make('title')->label('Nombre')->searchable()->sortable(),
                 TextColumn::make('service.title')->label('Categoría')->badge(),
                 TextColumn::make('location')->label('Ubicación')->searchable(),
-                ToggleColumn::make('is_featured')->label('En inicio'),
+                ToggleColumn::make('in_hero')->label('En hero'),
+                ToggleColumn::make('is_featured')->label('Destacado'),
                 ToggleColumn::make('is_active')->label('Visible'),
             ])
             ->filters([

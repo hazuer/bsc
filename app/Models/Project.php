@@ -9,14 +9,14 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
-#[Fillable(['service_id', 'title', 'slug', 'location', 'summary', 'description', 'cover_image', 'gallery', 'is_featured', 'is_active', 'sort_order'])]
+#[Fillable(['service_id', 'title', 'slug', 'location', 'summary', 'description', 'cover_image', 'gallery', 'is_featured', 'in_hero', 'is_active', 'sort_order'])]
 class Project extends Model
 {
     use HasManagedImages, HasSlug;
 
     protected function casts(): array
     {
-        return ['gallery' => 'array', 'is_featured' => 'boolean', 'is_active' => 'boolean'];
+        return ['gallery' => 'array', 'is_featured' => 'boolean', 'in_hero' => 'boolean', 'is_active' => 'boolean'];
     }
 
     protected function imageColumns(): array

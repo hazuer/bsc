@@ -46,6 +46,17 @@ class AdminTest extends TestCase
         }
     }
 
+    public function test_panel_explains_what_controls_the_hero(): void
+    {
+        $this->actingAs(User::factory()->create());
+
+        $this->get('/admin/projects')->assertSee('En hero')->assertSee('Destacado');
+        $this->get('/admin/projects/'.Project::first()->id.'/edit')
+            ->assertSee('Mostrar en el hero')->assertSee('hasta 8 proyectos')->assertSee('Proyecto destacado');
+        $this->get('/admin/slides')->assertSee('Fotos de respaldo del hero')->assertSee('ningún proyecto tiene activado');
+        $this->get('/admin/settings')->assertSee('Botón de cotización')->assertSee('Botón de proyectos');
+    }
+
     public function test_edit_buttons_in_the_lists_open_the_form(): void
     {
         $this->actingAs(User::factory()->create());

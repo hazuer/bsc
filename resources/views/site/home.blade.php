@@ -1,21 +1,88 @@
 <x-layout :solid-header="false">
-    <section class="hero" id="home">
-        <div class="hero-slider">
-            @foreach ($slides as $slide)
-                <div @class(['slide', 'active' => $loop->first]) style="background-image: url('{{ Storage::disk('public')->url($slide->image) }}');"></div>
-            @endforeach
+    @php
+        $words = fn (?string $text, int $from = 0) => collect(preg_split('/\s+/', trim((string) $text), -1, PREG_SPLIT_NO_EMPTY))
+            ->map(fn ($word, $i) => '<span class="w" style="--i: '.($from + $i).'">'.e($word).'</span>')->implode(' ');
+        $titleWords = count(preg_split('/\s+/', trim((string) $site('hero_title')), -1, PREG_SPLIT_NO_EMPTY));
+        preg_match('/^(\d+)(.*)$/', trim((string) $site('years_experience')), $years);
+        $counters = array_filter([
+            $years ? ['value' => (int) $years[1], 'suffix' => $years[2], 'label' => 'Years of Experience'] : null,
+            $stats['projects'] ? ['value' => $stats['projects'], 'suffix' => '', 'label' => 'Projects Completed'] : null,
+            $stats['services'] ? ['value' => $stats['services'], 'suffix' => '', 'label' => 'Specialties'] : null,
+        ]);
+    @endphp
+
+    <section @class(['hero', 'cine' => $heroProjects->isNotEmpty()]) id="home">
+        <div class="hero-slider cine-slider">
+            @if ($heroProjects->isNotEmpty())
+                @foreach ($heroProjects as $project)
+                    <div @class(['slide', 'active' => $loop->first]) style="background-image: url('{{ Storage::disk('public')->url($project->cover_image) }}');"></div>
+                @endforeach
+            @else
+                @foreach ($slides as $slide)
+                    <div @class(['slide', 'active' => $loop->first]) style="background-image: url('{{ Storage::disk('public')->url($slide->image) }}');"></div>
+                @endforeach
+            @endif
         </div>
         <div class="hero-overlay"></div>
+
         <div class="container hero-content">
             <span class="subtitle slide-up">{{ $site('company_name') }}</span>
-            <h1 class="title slide-up-delay-1">{{ $site('hero_title') }}<br><span class="text-accent">{{ $site('hero_highlight') }}</span></h1>
+            <h1 class="title">{!! $words($site('hero_title')) !!}<br><span class="text-accent">{!! $words($site('hero_highlight'), $titleWords) !!}</span></h1>
             <p class="description slide-up-delay-2">{{ $site('hero_description') }}</p>
             <div class="hero-buttons slide-up-delay-3">
-                <a href="#contact" class="btn btn-primary btn-large">Request a Quote</a>
-                <a href="{{ route('services.index') }}" class="btn btn-outline btn-large">Our Services</a>
+                <a href="#contact" class="btn btn-primary btn-large">{{ $site('hero_button_quote', 'Request a Quote') }}</a>
+                <a href="{{ route('projects.index') }}" class="btn btn-outline btn-large">{{ $site('hero_button_work', 'See Our Work') }}</a>
             </div>
         </div>
+
+        @if ($heroProjects->isNotEmpty())
+            <div class="cine-bottom">
+                <div class="container cine-bar">
+                    <div class="cine-captions" aria-live="polite">
+                        @foreach ($heroProjects as $project)
+                            <a href="{{ route('projects.show', $project) }}" @class(['cine-caption', 'active' => $loop->first]) @unless ($loop->first) tabindex="-1" aria-hidden="true" @endunless>
+                                <span class="cine-count">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }} / {{ str_pad($loop->count, 2, '0', STR_PAD_LEFT) }}</span>
+                                <span class="cine-text">
+                                    @if ($project->service)
+                                        <span class="cine-service">{{ $project->service->title }}</span>
+                                    @endif
+                                    <strong>{{ $project->title }}</strong>
+                                    @if ($project->location)
+                                        <span class="cine-location"><i class="fas fa-location-dot"></i> {{ $project->location }}</span>
+                                    @endif
+                                </span>
+                                <i class="fas fa-arrow-right cine-arrow"></i>
+                            </a>
+                        @endforeach
+                    </div>
+
+                    @if ($heroProjects->count() > 1)
+                        <div class="cine-thumbs">
+                            @foreach ($heroProjects as $project)
+                                <button type="button" @class(['cine-thumb', 'active' => $loop->first]) aria-label="Show {{ $project->title }}" @if ($loop->first) aria-current="true" @endif>
+                                    <img src="{{ Storage::disk('public')->url($project->cover_image) }}" alt="" loading="lazy">
+                                    <span class="cine-progress"></span>
+                                </button>
+                            @endforeach
+                        </div>
+                    @endif
+                </div>
+            </div>
+        @endif
     </section>
+
+    @if ($counters)
+        <section class="cine-stats" aria-label="Company highlights">
+            <div class="container cine-stats-grid">
+                @foreach ($counters as $counter)
+                    <div class="cine-stat reveal-up">
+                        <span class="cine-number"><span data-count="{{ $counter['value'] }}">{{ $counter['value'] }}</span>{{ $counter['suffix'] }}</span>
+                        <span class="cine-label">{{ $counter['label'] }}</span>
+                    </div>
+                @endforeach
+            </div>
+        </section>
+    @endif
 
     <section class="about section" id="about">
         <div class="container about-container">

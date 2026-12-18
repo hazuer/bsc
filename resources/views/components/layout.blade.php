@@ -1,4 +1,4 @@
-@props(['title' => null, 'description' => null, 'image' => null, 'solidHeader' => true])
+@props(['title' => null, 'description' => null, 'image' => null, 'solidHeader' => true, 'noindex' => false])
 @php
     $company = $site('company_name', config('app.name'));
     $logo = $site('logo') ? Storage::disk('public')->url($site('logo')) : asset('images/logo.png');
@@ -13,6 +13,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ $title ? "$title | $company" : "$company | ".$site('hero_title') }}</title>
     <meta name="description" content="{{ $description }}">
+    @if (config('site.noindex') || $noindex)
+        <meta name="robots" content="noindex, nofollow">
+    @endif
     <link rel="canonical" href="{{ url()->current() }}">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="{{ $company }}">
@@ -46,11 +49,28 @@
                 </ul>
             </nav>
 
-            <a href="{{ route('home') }}#contact" class="btn btn-primary nav-cta">Get a Quote</a>
+            <div class="nav-actions">
+                <a href="{{ route('search') }}" class="search-toggle" id="search-toggle" aria-label="Search" aria-controls="search-panel" aria-expanded="false">
+                    <i class="fas fa-search"></i>
+                </a>
 
-            <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Menu" aria-controls="nav-menu" aria-expanded="false">
-                <i class="fas fa-bars"></i>
-            </button>
+                <a href="{{ route('home') }}#contact" class="btn btn-primary nav-cta">Get a Quote</a>
+
+                <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Menu" aria-controls="nav-menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="search-panel" id="search-panel" hidden>
+            <div class="container">
+                <form action="{{ route('search') }}" method="get" class="search-form" role="search">
+                    <label for="search-input" class="sr-only">Search services and projects</label>
+                    <input type="search" name="q" id="search-input" placeholder="Search services and projects" maxlength="100" autocomplete="off" value="{{ request()->routeIs('search') ? request('q') : '' }}">
+                    <button type="submit" aria-label="Search"><i class="fas fa-search"></i></button>
+                    <button type="button" class="search-close" id="search-close" aria-label="Close search"><i class="fas fa-times"></i></button>
+                </form>
+            </div>
         </div>
     </header>
 

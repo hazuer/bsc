@@ -40,6 +40,8 @@ class ContentSeeder extends Seeder
             'business_hours' => 'Mon - Sat: 9:00 am - 8:00 pm',
             'hero_title' => 'We build quality.',
             'hero_highlight' => 'We deliver trust.',
+            'hero_button_quote' => 'Request a Quote',
+            'hero_button_work' => 'See Our Work',
             'hero_description' => 'We transform your vision into reality with the highest standards of quality and durability in every residential and commercial project.',
             'about_title' => 'Building strong foundations for your future',
             'about_text' => '<p>At <strong>Building Solutions Contractors</strong>, we are more than just a construction company; we are your partners in developing life projects. With years of experience in the industry, we take pride in delivering exceptional results that exceed expectations.</p>',
@@ -124,6 +126,7 @@ class ContentSeeder extends Seeder
                 'cover_image' => $this->image("{$prefix}-1", 'projects'),
                 'gallery' => array_map(fn (int $n): string => $this->image("{$prefix}-{$n}", 'projects'), range(1, $count)),
                 'is_featured' => true,
+                'in_hero' => true,
                 'sort_order' => Project::count() + 1,
             ]);
         }
